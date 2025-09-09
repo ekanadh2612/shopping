@@ -1,0 +1,54 @@
+.container{
+max-width:800px;
+background-color:white;
+margin:15px auto;
+padding:10px;
+border-radius:5px;
+box-shadow:2px 4px 10px 5px violet;
+}
+
+#productRow{
+display:flex;
+justify-content:space-between;
+align-items:center;
+border:2px solid black;
+padding:5px 10px;
+border-radius:5px;
+margin:10px 0;
+}
+
+h1{
+text-align:center;
+}
+
+h2{
+margin:10px 0;
+}
+
+button{
+background-color:rgb(101,101,235);
+border:none;
+border-radius:5px;
+color:white;
+padding:10px 20px;
+cursor:pointer;
+}
+
+button:hover{
+background-color:rgb(60,60,150);
+}
+
+#feedback{
+position:fixed;
+top:20px;
+right:40px;
+background-color:green;
+color:white;
+padding:10px 10px;
+border:none;
+display:none;
+}
+
+#totalPrice{
+text-align:right;
+}
